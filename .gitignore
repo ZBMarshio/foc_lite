@@ -1,6 +1,6 @@
 # CMake / VS Code / CubeMX / clangd 构建产物与本地状态
+# 注：CMake 的 Debug/Release 构建产物统一在 build/ 下，不写裸 Debug/ 以免 Windows 大小写不敏感误忽略 debug/openocd.cfg
 build/
-Debug/
 Release/
 .mxproject
 .cache/

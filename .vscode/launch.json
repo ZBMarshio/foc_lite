@@ -1,0 +1,26 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32G431 (OpenOCD)",
+            "type": "cortex-debug",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/Debug/foc_lite.elf",
+            "servertype": "openocd",
+            "serverpath": "C:/OpenOCD-20260302-0.12.0/bin/openocd.exe",
+            "armToolchainPath": "C:/Program Files/Arm/GNU Toolchain mingw-w64-x86_64-arm-none-eabi/bin",
+            "searchDir": [
+                "C:/OpenOCD-20260302-0.12.0/share/openocd/scripts"
+            ],
+            "configFiles": [
+                "${workspaceFolder}/debug/openocd.cfg"
+            ],
+            "runToEntryPoint": "main",
+            "preLaunchTask": "CMake: Build (Debug)"
+        }
+    ]
+}
