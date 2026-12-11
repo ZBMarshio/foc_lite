@@ -45,6 +45,10 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here (BSP / Lib / App, added module by module)
+    Lib/lib_ringbuf.c
+    BSP/bsp_gpio.c
+    BSP/bsp_uart.c
+    App/app_main.c
 )
 
 # Add include paths
